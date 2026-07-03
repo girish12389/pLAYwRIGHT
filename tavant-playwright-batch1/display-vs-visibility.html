@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>display:none vs visibility:hidden</title>
+
+    <style>
+        .box {
+            width: 200px;
+            height: 60px;
+            background-color: lightblue;
+            border: 2px solid black;
+            text-align: center;
+            line-height: 60px;
+            margin: 10px 0;
+            font-weight: bold;
+        }
+
+        .displayNone {
+            display: none;
+        }
+
+        .visibilityHidden {
+            visibility: hidden;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h2>display: none Example</h2>
+
+    <div class="box">Box 1</div>
+    <div class="box displayNone">Box 2 (display:none)</div>
+    <div class="box">Box 3</div>
+
+    <hr>
+
+    <h2>visibility: hidden Example</h2>
+
+    <div class="box">Box A</div>
+    <div class="box visibilityHidden">Box B (visibility:hidden)</div>
+    <div class="box">Box C</div>
+
+</body>
+</html>

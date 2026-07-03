@@ -1,0 +1,280 @@
+{
+  "config": {
+    "configFile": "/Users/piyushgupta/Documents/Playwright Training/corporate/tavant-playwright-batch1/playwright.config.ts",
+    "rootDir": "/Users/piyushgupta/Documents/Playwright Training/corporate/tavant-playwright-batch1/tests",
+    "forbidOnly": false,
+    "fullyParallel": true,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 2
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "/Users/piyushgupta/Documents/Playwright Training/corporate/tavant-playwright-batch1/test-results",
+        "repeatEach": 1,
+        "retries": 1,
+        "metadata": {
+          "actualWorkers": 2
+        },
+        "id": "chromium",
+        "name": "chromium",
+        "testDir": "/Users/piyushgupta/Documents/Playwright Training/corporate/tavant-playwright-batch1/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 30000
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "list",
+        null
+      ],
+      [
+        "html",
+        {
+          "open": "always",
+          "outputFolder": "html-report"
+        }
+      ],
+      [
+        "junit",
+        {
+          "outputFile": "junit.xml"
+        }
+      ],
+      [
+        "json",
+        {
+          "outputFile": "report.json"
+        }
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "runAgents": "none",
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "missing",
+    "updateSourceMethod": "patch",
+    "version": "1.58.2",
+    "workers": 4,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "google.spec.ts",
+      "file": "google.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "Check page title",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 1842,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m\"Google\u001b[7m1\u001b[27m\"\u001b[39m\nReceived: \u001b[31m\"Google\"\u001b[39m",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m\"Google\u001b[7m1\u001b[27m\"\u001b[39m\nReceived: \u001b[31m\"Google\"\u001b[39m\n    at /Users/piyushgupta/Documents/Playwright Training/corporate/tavant-playwright-batch1/tests/google.spec.ts:9:19",
+                    "location": {
+                      "file": "/Users/piyushgupta/Documents/Playwright Training/corporate/tavant-playwright-batch1/tests/google.spec.ts",
+                      "column": 19,
+                      "line": 9
+                    },
+                    "snippet": "\u001b[0m \u001b[90m  7 |\u001b[39m     console\u001b[33m.\u001b[39mlog(\u001b[32m'Page title is: '\u001b[39m \u001b[33m+\u001b[39m title)\u001b[33m;\u001b[39m\n \u001b[90m  8 |\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m  9 |\u001b[39m     expect(title)\u001b[33m.\u001b[39mtoBe(\u001b[32m'Google1'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                   \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 10 |\u001b[39m })\n \u001b[90m 11 |\u001b[39m\n \u001b[90m 12 |\u001b[39m test\u001b[33m.\u001b[39mskip(\u001b[32m'Check page url'\u001b[39m\u001b[33m,\u001b[39m \u001b[36masync\u001b[39m ({ page }) \u001b[33m=>\u001b[39m {\u001b[0m"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "/Users/piyushgupta/Documents/Playwright Training/corporate/tavant-playwright-batch1/tests/google.spec.ts",
+                        "column": 19,
+                        "line": 9
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m\"Google\u001b[7m1\u001b[27m\"\u001b[39m\nReceived: \u001b[31m\"Google\"\u001b[39m\n\n\u001b[0m \u001b[90m  7 |\u001b[39m     console\u001b[33m.\u001b[39mlog(\u001b[32m'Page title is: '\u001b[39m \u001b[33m+\u001b[39m title)\u001b[33m;\u001b[39m\n \u001b[90m  8 |\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m  9 |\u001b[39m     expect(title)\u001b[33m.\u001b[39mtoBe(\u001b[32m'Google1'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                   \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 10 |\u001b[39m })\n \u001b[90m 11 |\u001b[39m\n \u001b[90m 12 |\u001b[39m test\u001b[33m.\u001b[39mskip(\u001b[32m'Check page url'\u001b[39m\u001b[33m,\u001b[39m \u001b[36masync\u001b[39m ({ page }) \u001b[33m=>\u001b[39m {\u001b[0m\n\u001b[2m    at /Users/piyushgupta/Documents/Playwright Training/corporate/tavant-playwright-batch1/tests/google.spec.ts:9:19\u001b[22m"
+                    }
+                  ],
+                  "stdout": [
+                    {
+                      "text": "Page title is: Google\n"
+                    }
+                  ],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-03-25T05:05:48.110Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "screenshot",
+                      "contentType": "image/png",
+                      "path": "/Users/piyushgupta/Documents/Playwright Training/corporate/tavant-playwright-batch1/test-results/google-Check-page-title-chromium/test-failed-1.png"
+                    },
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/Users/piyushgupta/Documents/Playwright Training/corporate/tavant-playwright-batch1/test-results/google-Check-page-title-chromium/video.webm"
+                    },
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "/Users/piyushgupta/Documents/Playwright Training/corporate/tavant-playwright-batch1/test-results/google-Check-page-title-chromium/error-context.md"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "/Users/piyushgupta/Documents/Playwright Training/corporate/tavant-playwright-batch1/tests/google.spec.ts",
+                    "column": 19,
+                    "line": 9
+                  }
+                },
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 1354,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m\"Google\u001b[7m1\u001b[27m\"\u001b[39m\nReceived: \u001b[31m\"Google\"\u001b[39m",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m\"Google\u001b[7m1\u001b[27m\"\u001b[39m\nReceived: \u001b[31m\"Google\"\u001b[39m\n    at /Users/piyushgupta/Documents/Playwright Training/corporate/tavant-playwright-batch1/tests/google.spec.ts:9:19",
+                    "location": {
+                      "file": "/Users/piyushgupta/Documents/Playwright Training/corporate/tavant-playwright-batch1/tests/google.spec.ts",
+                      "column": 19,
+                      "line": 9
+                    },
+                    "snippet": "\u001b[0m \u001b[90m  7 |\u001b[39m     console\u001b[33m.\u001b[39mlog(\u001b[32m'Page title is: '\u001b[39m \u001b[33m+\u001b[39m title)\u001b[33m;\u001b[39m\n \u001b[90m  8 |\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m  9 |\u001b[39m     expect(title)\u001b[33m.\u001b[39mtoBe(\u001b[32m'Google1'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                   \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 10 |\u001b[39m })\n \u001b[90m 11 |\u001b[39m\n \u001b[90m 12 |\u001b[39m test\u001b[33m.\u001b[39mskip(\u001b[32m'Check page url'\u001b[39m\u001b[33m,\u001b[39m \u001b[36masync\u001b[39m ({ page }) \u001b[33m=>\u001b[39m {\u001b[0m"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "/Users/piyushgupta/Documents/Playwright Training/corporate/tavant-playwright-batch1/tests/google.spec.ts",
+                        "column": 19,
+                        "line": 9
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m\"Google\u001b[7m1\u001b[27m\"\u001b[39m\nReceived: \u001b[31m\"Google\"\u001b[39m\n\n\u001b[0m \u001b[90m  7 |\u001b[39m     console\u001b[33m.\u001b[39mlog(\u001b[32m'Page title is: '\u001b[39m \u001b[33m+\u001b[39m title)\u001b[33m;\u001b[39m\n \u001b[90m  8 |\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m  9 |\u001b[39m     expect(title)\u001b[33m.\u001b[39mtoBe(\u001b[32m'Google1'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                   \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 10 |\u001b[39m })\n \u001b[90m 11 |\u001b[39m\n \u001b[90m 12 |\u001b[39m test\u001b[33m.\u001b[39mskip(\u001b[32m'Check page url'\u001b[39m\u001b[33m,\u001b[39m \u001b[36masync\u001b[39m ({ page }) \u001b[33m=>\u001b[39m {\u001b[0m\n\u001b[2m    at /Users/piyushgupta/Documents/Playwright Training/corporate/tavant-playwright-batch1/tests/google.spec.ts:9:19\u001b[22m"
+                    }
+                  ],
+                  "stdout": [
+                    {
+                      "text": "Page title is: Google\n"
+                    }
+                  ],
+                  "stderr": [],
+                  "retry": 1,
+                  "startTime": "2026-03-25T05:05:51.713Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "screenshot",
+                      "contentType": "image/png",
+                      "path": "/Users/piyushgupta/Documents/Playwright Training/corporate/tavant-playwright-batch1/test-results/google-Check-page-title-chromium-retry1/test-failed-1.png"
+                    },
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/Users/piyushgupta/Documents/Playwright Training/corporate/tavant-playwright-batch1/test-results/google-Check-page-title-chromium-retry1/video.webm"
+                    },
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "/Users/piyushgupta/Documents/Playwright Training/corporate/tavant-playwright-batch1/test-results/google-Check-page-title-chromium-retry1/error-context.md"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "/Users/piyushgupta/Documents/Playwright Training/corporate/tavant-playwright-batch1/tests/google.spec.ts",
+                    "column": 19,
+                    "line": 9
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "2f49c835ea3dee8a4010-59f69093508ca4cf19c3",
+          "file": "google.spec.ts",
+          "line": 3,
+          "column": 1
+        },
+        {
+          "title": "Check page url",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [
+                {
+                  "type": "skip",
+                  "location": {
+                    "file": "/Users/piyushgupta/Documents/Playwright Training/corporate/tavant-playwright-batch1/tests/google.spec.ts",
+                    "line": 12,
+                    "column": 6
+                  }
+                }
+              ],
+              "expectedStatus": "skipped",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": -1,
+                  "parallelIndex": -1,
+                  "status": "skipped",
+                  "duration": 0,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-03-25T05:05:47.638Z",
+                  "annotations": [
+                    {
+                      "type": "skip",
+                      "location": {
+                        "file": "/Users/piyushgupta/Documents/Playwright Training/corporate/tavant-playwright-batch1/tests/google.spec.ts",
+                        "line": 12,
+                        "column": 6
+                      }
+                    }
+                  ],
+                  "attachments": []
+                }
+              ],
+              "status": "skipped"
+            }
+          ],
+          "id": "2f49c835ea3dee8a4010-ae4cd9cea454a6496ea1",
+          "file": "google.spec.ts",
+          "line": 12,
+          "column": 6
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-03-25T05:05:47.624Z",
+    "duration": 5968.346,
+    "expected": 0,
+    "skipped": 1,
+    "unexpected": 1,
+    "flaky": 0
+  }
+}

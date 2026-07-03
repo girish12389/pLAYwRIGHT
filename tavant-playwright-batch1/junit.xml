@@ -1,0 +1,85 @@
+<testsuites id="" name="" tests="2" failures="1" skipped="1" errors="0" time="5.9683459999999995">
+<testsuite name="google.spec.ts" timestamp="2026-03-25T05:05:47.638Z" hostname="chromium" tests="2" failures="1" skipped="1" time="3.196" errors="0">
+<testcase name="Check page title" classname="google.spec.ts" time="3.196">
+<failure message="google.spec.ts:3:1 Check page title" type="FAILURE">
+<![CDATA[  [chromium] › google.spec.ts:3:1 › Check page title ───────────────────────────────────────────────
+
+    Error: expect(received).toBe(expected) // Object.is equality
+
+    Expected: "Google1"
+    Received: "Google"
+
+       7 |     console.log('Page title is: ' + title);
+       8 |
+    >  9 |     expect(title).toBe('Google1');
+         |                   ^
+      10 | })
+      11 |
+      12 | test.skip('Check page url', async ({ page }) => {
+        at /Users/piyushgupta/Documents/Playwright Training/corporate/tavant-playwright-batch1/tests/google.spec.ts:9:19
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ../test-results/google-Check-page-title-chromium/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    ../test-results/google-Check-page-title-chromium/video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ../test-results/google-Check-page-title-chromium/error-context.md
+
+    Retry #1 ───────────────────────────────────────────────────────────────────────────────────────
+
+    Error: expect(received).toBe(expected) // Object.is equality
+
+    Expected: "Google1"
+    Received: "Google"
+
+       7 |     console.log('Page title is: ' + title);
+       8 |
+    >  9 |     expect(title).toBe('Google1');
+         |                   ^
+      10 | })
+      11 |
+      12 | test.skip('Check page url', async ({ page }) => {
+        at /Users/piyushgupta/Documents/Playwright Training/corporate/tavant-playwright-batch1/tests/google.spec.ts:9:19
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ../test-results/google-Check-page-title-chromium-retry1/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    ../test-results/google-Check-page-title-chromium-retry1/video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ../test-results/google-Check-page-title-chromium-retry1/error-context.md
+]]>
+</failure>
+<system-out>
+<![CDATA[Page title is: Google
+
+[[ATTACHMENT|test-results/google-Check-page-title-chromium/test-failed-1.png]]
+
+[[ATTACHMENT|test-results/google-Check-page-title-chromium/video.webm]]
+
+[[ATTACHMENT|test-results/google-Check-page-title-chromium/error-context.md]]
+Page title is: Google
+
+[[ATTACHMENT|test-results/google-Check-page-title-chromium-retry1/test-failed-1.png]]
+
+[[ATTACHMENT|test-results/google-Check-page-title-chromium-retry1/video.webm]]
+
+[[ATTACHMENT|test-results/google-Check-page-title-chromium-retry1/error-context.md]]
+]]>
+</system-out>
+</testcase>
+<testcase name="Check page url" classname="google.spec.ts" time="0">
+<properties>
+<property name="skip" value="">
+</property>
+</properties>
+<skipped>
+</skipped>
+</testcase>
+</testsuite>
+</testsuites>
